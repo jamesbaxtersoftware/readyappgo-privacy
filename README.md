@@ -148,6 +148,6 @@ We may update this policy from time to time. The latest version will always be p
 
 ## Contact
 
-James Baxter / DrinkLogger  
+DrinkLogger  
 developerjam@gmail.com
 
